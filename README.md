@@ -156,4 +156,8 @@ mount | grep BADRU-HDE && (cd dufs && docker compose up -d --force-recreate)
 
 ## Lisensi
 
-Belum ditentukan.
+MIT License — lihat [LICENSE](LICENSE). Copyright (c) 2026 Badru. Bebas dipakai, diubah, dan didistribusikan ulang dengan tetap menyertakan notice hak cipta.
+
+File `.yaml` di repo ini hanya konfigurasi; image yang dipakai (`jellyfin/jellyfin`, `postgres`, `redis`, `rabbitmq`, `sigoden/dufs`, `nginx`) tunduk pada lisensi masing-masing proyek — Jellyfin GPL-2.0, PostgreSQL License, Redis: lihat catatan di bawah, RabbitMQ MPL-2.0, dufs MIT/Apache-2.0, nginx BSD-2-Clause.
+
+> Catatan Redis: rilis resmi `redis:7-alpine` dari Docker Hub dibuat sebelum perubahan lisensi Redis 7.4 (RSALv2/SSPLv1). Kalau nanti naik ke `redis:8` atau image resmi terbaru, cek ulang lisensinya karena tidak lagi BSD-3.
