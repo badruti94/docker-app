@@ -1,5 +1,3 @@
-version: "3.8"
-
 services:
   nginx-example:
     container_name: nginx-example

@@ -1,0 +1,57 @@
+# ---------------------------------------------------------------------------
+# Data runtime layanan (jangan pernah di-commit)
+# ---------------------------------------------------------------------------
+
+# Jellyfin membuat folder ini saat pertama kali jalan; isinya database,
+# metadata, transcode cache, dan log — besar dan spesifik per mesin.
+jellyfin/config/
+jellyfin/cache/
+jellyfin/media/
+
+# Data yang mungkin dibuat bind-mount lain di masa depan
+data/
+pgdata/
+redis-data/
+rabbitmq_data/
+
+# Log dan dump
+*.log
+logs/
+
+# ---------------------------------------------------------------------------
+# Kredensial
+# ---------------------------------------------------------------------------
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+id_rsa*
+
+# ---------------------------------------------------------------------------
+# Override / file lokal
+# ---------------------------------------------------------------------------
+docker-compose.override.yml
+docker-compose.override.yaml
+compose.override.yml
+compose.override.yaml
+*.local.yml
+*.local.yaml
+
+# ---------------------------------------------------------------------------
+# Artefak OS & editor
+# ---------------------------------------------------------------------------
+.DS_Store
+._*
+Thumbs.db
+desktop.ini
+*.swp
+*~
+.idea/
+.vscode/
+
+# ---------------------------------------------------------------------------
+# File sementara
+# ---------------------------------------------------------------------------
+*.tmp
+*.bak

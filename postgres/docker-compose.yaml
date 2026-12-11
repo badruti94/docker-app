@@ -1,5 +1,3 @@
-version: "3.8"
-
 services:
   postgres-example:
     container_name: postgres-example
