@@ -1,0 +1,10 @@
+services:
+  dufs:
+    image: sigoden/dufs:latest
+    container_name: dufs
+    ports:
+      - "5000:5000"
+    volumes:
+      - /media/badru/BADRU-HDE/Videos:/data:ro
+    command: /data -A
+    restart: unless-stopped
